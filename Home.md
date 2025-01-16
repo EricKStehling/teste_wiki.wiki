@@ -1,3 +1,10 @@
-Teste de wiki
+Cartões CRC (Class Responsibility Collaborator)
 
-![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Screenshot%202025-01-15%20at%2018-55-14%20SimpleCrcApp.png)
+![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Jogador_CRC.jpeg) 
+![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Tabuleiro_CRC.jpeg) 
+***
+![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Gerente_CRC.jpeg)
+***
+![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Jogos_CRC.jpeg)
+
+> ![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Velha_CRC.jpeg) ![](https://github.com/EricKStehling/teste_wiki/blob/main/wiki_images/Lig4_CRC.jpeg)
